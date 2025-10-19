@@ -1,0 +1,192 @@
+[
+  {
+    "_id": "66069ff93007b006635c0245",
+    "brandName": "Ward, Hand and Ortiz",
+    "headquarters": "Jastside",
+    "numberOfLocations": 2132,
+    "yearCreated": "1970",
+    "updatedAt": "2025-10-19T03:09:03.931Z",
+    "yearFounded": 1970
+  },
+  {
+    "_id": "66069ff93007b006635c0246",
+    "brandName": "Ergonomic Frozen Bacon",
+    "headquarters": "Gavinstead",
+    "numberOfLocations": 1,
+    "yearFounded": 2000,
+    "updatedAt": "2025-10-19T03:09:04.129Z"
+  },
+  {
+    "_id": "66069ff93007b006635c0247",
+    "brandName": "Breitenberg, Greenholt and Ledner",
+    "headquarters": "Fort Lenna",
+    "numberOfLocations": 1000,
+    "yearFounded": 1982,
+    "updatedAt": "2025-10-19T03:09:04.332Z"
+  },
+  {
+    "_id": "66069ff93007b006635c0248",
+    "brandName": "Modern Granite Fish",
+    "headquarters": "Kundebury",
+    "numberOfLocations": 1,
+    "yearCreated": "1970",
+    "yearFounded": 1970,
+    "updatedAt": "2025-10-19T03:09:04.537Z"
+  },
+  {
+    "_id": "66069ff93007b006635c0249",
+    "brandName": "Gorgeous Granite Pizza",
+    "headquarters": "Jonesborough",
+    "numberOfLocations": 1,
+    "yearsFounded": "1980",
+    "updatedAt": "2025-10-19T03:09:04.701Z",
+    "yearFounded": 1980
+  },
+  {
+    "_id": "66069ff93007b006635c024a",
+    "brandName": "Oriental Plastic Pants",
+    "headquarters": "Wardfort",
+    "numberOfLocations": 1,
+    "yearCreated": 1970,
+    "yearFounded": 1970,
+    "updatedAt": "2025-10-19T03:09:04.905Z"
+  },
+  {
+    "_id": "66069ff93007b006635c024b",
+    "brandName": "Refined Granite Towels",
+    "headquarters": "Lemkeland",
+    "numberOfLocations": 1,
+    "yearFounded": 2000,
+    "updatedAt": "2025-10-19T03:09:05.110Z"
+  },
+  {
+    "_id": "66069ff93007b006635c024c",
+    "brand": {},
+    "brandName": "Corkery Inc",
+    "hqAddress": "DuBuqueburgh",
+    "numberOfLocations": 9200,
+    "yearFounded": 1935,
+    "headquarters": "DuBuqueburgh",
+    "updatedAt": "2025-10-19T03:09:05.259Z"
+  },
+  {
+    "_id": "66069ff93007b006635c024d",
+    "brand": {
+      "name": "Licensed Concrete Tuna"
+    },
+    "headquarters": "West Mylesboro",
+    "numberOfLocations": 1,
+    "yearFounded": 2000,
+    "brandName": "Licensed Concrete Tuna",
+    "updatedAt": "2025-10-19T03:09:05.463Z"
+  },
+  {
+    "_id": "66069ff93007b006635c024e",
+    "brand": "",
+    "brandName": "Generic Cotton Pizza",
+    "headquarters": "North Ralphport",
+    "numberOfLocations": 1,
+    "yearFounded": 2000,
+    "updatedAt": "2025-10-19T03:09:05.664Z"
+  },
+  {
+    "_id": "68f4565ffc7719b7ccdec07c",
+    "brandName": "Hilll, Bahringer and Spencer",
+    "yearFounded": 1793,
+    "headquarters": "Kuhnville",
+    "numberOfLocations": 3114,
+    "__v": 0,
+    "createdAt": "2025-10-19T03:09:19.709Z",
+    "updatedAt": "2025-10-19T03:09:19.709Z"
+  },
+  {
+    "_id": "68f4565ffc7719b7ccdec07d",
+    "brandName": "Vandervort, Reilly and Haley",
+    "yearFounded": 1865,
+    "headquarters": "East Carsonburgh",
+    "numberOfLocations": 1537,
+    "__v": 0,
+    "createdAt": "2025-10-19T03:09:19.709Z",
+    "updatedAt": "2025-10-19T03:09:19.709Z"
+  },
+  {
+    "_id": "68f4565ffc7719b7ccdec07e",
+    "brandName": "Johnston - Breitenberg",
+    "yearFounded": 1721,
+    "headquarters": "Turcotteville",
+    "numberOfLocations": 2876,
+    "__v": 0,
+    "createdAt": "2025-10-19T03:09:19.709Z",
+    "updatedAt": "2025-10-19T03:09:19.709Z"
+  },
+  {
+    "_id": "68f4565ffc7719b7ccdec07f",
+    "brandName": "Greenfelder and Sons",
+    "yearFounded": 1665,
+    "headquarters": "Virginiemouth",
+    "numberOfLocations": 1201,
+    "__v": 0,
+    "createdAt": "2025-10-19T03:09:19.710Z",
+    "updatedAt": "2025-10-19T03:09:19.710Z"
+  },
+  {
+    "_id": "68f4565ffc7719b7ccdec080",
+    "brandName": "Pfannerstill, Johnston and Stokes",
+    "yearFounded": 1907,
+    "headquarters": "West Lukasburgh",
+    "numberOfLocations": 4905,
+    "__v": 0,
+    "createdAt": "2025-10-19T03:09:19.710Z",
+    "updatedAt": "2025-10-19T03:09:19.710Z"
+  },
+  {
+    "_id": "68f4565ffc7719b7ccdec081",
+    "brandName": "Johns - Schaden",
+    "yearFounded": 1791,
+    "headquarters": "South Jaidachester",
+    "numberOfLocations": 908,
+    "__v": 0,
+    "createdAt": "2025-10-19T03:09:19.710Z",
+    "updatedAt": "2025-10-19T03:09:19.710Z"
+  },
+  {
+    "_id": "68f4565ffc7719b7ccdec082",
+    "brandName": "Braun, Hirthe and Dooley",
+    "yearFounded": 1920,
+    "headquarters": "Shayneland",
+    "numberOfLocations": 3869,
+    "__v": 0,
+    "createdAt": "2025-10-19T03:09:19.710Z",
+    "updatedAt": "2025-10-19T03:09:19.710Z"
+  },
+  {
+    "_id": "68f4565ffc7719b7ccdec083",
+    "brandName": "Kilback, Wilkinson and Bahringer",
+    "yearFounded": 1638,
+    "headquarters": "Haleyburgh",
+    "numberOfLocations": 4097,
+    "__v": 0,
+    "createdAt": "2025-10-19T03:09:19.710Z",
+    "updatedAt": "2025-10-19T03:09:19.710Z"
+  },
+  {
+    "_id": "68f4565ffc7719b7ccdec084",
+    "brandName": "Kertzmann, Schamberger and Ullrich",
+    "yearFounded": 1983,
+    "headquarters": "New Ayla",
+    "numberOfLocations": 1335,
+    "__v": 0,
+    "createdAt": "2025-10-19T03:09:19.710Z",
+    "updatedAt": "2025-10-19T03:09:19.710Z"
+  },
+  {
+    "_id": "68f4565ffc7719b7ccdec085",
+    "brandName": "Reynolds - Connelly",
+    "yearFounded": 1733,
+    "headquarters": "Coon Rapids",
+    "numberOfLocations": 4545,
+    "__v": 0,
+    "createdAt": "2025-10-19T03:09:19.710Z",
+    "updatedAt": "2025-10-19T03:09:19.710Z"
+  }
+]

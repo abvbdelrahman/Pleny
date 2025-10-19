@@ -1,0 +1,27 @@
+{
+  "name": "brand-data-transform",
+  "version": "1.0.0",
+  "description": "A small TypeScript project to seed and transform brand data",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "seed": "ts-node src/scripts/seed-brands.ts",
+    "transform": "ts-node src/scripts/transform-brands.ts",
+    "mongo:import": "ts-node src/scripts/import-json-to-mongo.ts",
+    "mongo:export": "ts-node src/scripts/export-mongo-brands.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/ajv": "^1.0.4",
+    "@types/node": "^24.8.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^4.9.5"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "ajv": "^8.17.1",
+    "mongoose": "^7.8.7"
+  }
+}
